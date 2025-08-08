@@ -1,0 +1,96 @@
+
+/* BODY */
+body {
+    background-color: #ece6d9;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #665039;
+    
+}
+
+/* CONTAINER */
+section, .navbar-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff9f4;
+    border: 6px double #d89aa5;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 5px 5px 20px #e1cfc5;
+}
+
+/* NAVBAR */
+.navbar-container {
+    background-color: #d89aa5;
+    border-bottom: 4px dashed #a96275;
+}
+
+.ul-navbar {
+    display: flex;
+    justify-content: center;
+    gap:  5px;
+}
+
+.a-navbar {
+    color: #fff;
+
+    font-weight: bold;
+    background: #f4c2c2;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 2px solid #b96c82;
+    transition: 0.3s;
+}
+
+.a-navbar:hover {
+    background-color: #fff;
+    color: #b96c82;
+}
+
+/* HEADINGS */
+h1, h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5em;
+    color: #b96c82;
+    text-align: center;
+}
+
+/* LIST */
+ul {
+    list-style: circle inside;
+    line-height: 1.8;
+    padding-left: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* IMAGE */
+.img-content {
+    display: block;
+    margin: 30px auto;
+    border: 5px dotted #609569;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #caa2af;
+    width: 300px;
+}
+
+/* BUTTON LINK */
+.content-text, .biodata-pengalaman {
+    display: inline-block;
+    background-color: #fceaff;
+    color: #a96275;
+    border: 2px dashed #609569;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+/* Pengalaman */
+.pengalaman-item {
+    background-color: #fff0f5;
+    border-left: 6px solid #e09ca1;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
